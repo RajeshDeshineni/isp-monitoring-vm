@@ -1,0 +1,17 @@
+# Ignore Logs and State
+*.log
+state/
+ack/
+__pycache__/
+
+# Ignore Virtual Environments and Data
+venv/
+data/
+db/
+sqlite/
+grafana_data/
+
+# Ignore local system files
+.DS_Store
+*.tmp
+*.lock
