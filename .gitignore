@@ -11,6 +11,9 @@ db/
 sqlite/
 grafana_data/
 
+# Ignore Large Binary Databases (DO NOT STORE IN GIT)
+*.mmdb
+
 # Ignore local system files
 .DS_Store
 *.tmp
