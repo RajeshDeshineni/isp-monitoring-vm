@@ -1,2 +1,20 @@
-requests
-geoip2
+# ISP Monitoring Suite - Zone 1 (HYDW)
+
+## System Dependencies
+Install the following via apt:
+- mtr, whois, jq, nmap, ipcalc, grepcidr, ncat, aha
+
+## ASN Tool & Database
+1. Install ASN tool: 
+   `sudo wget https://raw.githubusercontent.com/nitefood/asn/master/asn -O /usr/local/bin/asn`
+2. Download MaxMind ASN DB to: 
+   `/opt/asn/GeoLite2-ASN.mmdb`
+
+## Directory Structure
+- `/opt/isp_monitor`: Script root
+- `/mnt/nas_logs`: Source diagnostic logs
+- `/mnt/team/NetworkTool/ASN/HYD/Zone1`: Evidence export path - This can be configured as per your requirement
+
+## Cron Jobs (sudo crontab -e)
+*/5 * * * * /usr/bin/python3 /opt/isp_monitor/isp_reasoner.py >> /tmp/isp_reasoner.log 2>&1
+*/5 * * * * /usr/bin/python3 /opt/isp_monitor/generate_evidence.py >> /tmp/evidence_cron.log 2>&1
