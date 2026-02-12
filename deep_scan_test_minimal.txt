@@ -1,0 +1,19 @@
+ISP DEEP SCAN MINIMAL TEST REPORT
+======================================================================
+Detected At : Jan 30, 2026 - 03:09 PM IST
+Target IP   : 34.210.149.93
+======================================================================
+
+CRITICAL PATH ANALYSIS (BGP Summary):
+│ AS path to 34.210.149.93 │
+╰──────────────────────────╯
+(B
+  9498   BBIL-AP BHARTI Airtel Ltd. •  TOP 35 AS   Local AS 
+ ╭╯
+ ╰1299   TWELVE99 - Arelion Sweden AB •  TOP 10 AS 
+ ╭╯
+ ╰16509  AMAZON-02 - Amazon.com •  TOP 1000 AS 
+
+(B
+
+======================================================================

@@ -1,0 +1,195 @@
+ISP DEEP SCAN TEST REPORT (CLEAN VERSION)
+======================================================================
+Detected At : Jan 30, 2026 - 03:00:47 PM IST
+Target IP   : 34.210.149.93
+Reasoning   : Manual Deep Scan Test Triggered for Formatting Check
+======================================================================
+
+DEEP PATH ANALYSIS (Live BGP/IXP Data):
+
+╭──────────────────────────────╮
+│ ASN lookup for 34.210.149.93 │
+╰──────────────────────────────╯
+(B[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h
+ 34.210.149.93 ┌PTR ec2-34-210-149-93.us-west-2.compute.amazonaws.com
+               ├ASN 16509 (AMAZON-02 - Amazon.com, US)
+               ├RNK #564  TOP 1000 AS 
+               ├ORG Amazon Technologies Inc.
+               ├NET 34.208.0.0/12 (AT-88-Z)
+               ├ABU trustandsafety@support.aws.com
+               ├ROA ✓ VALID (2 ROAs found)
+               ├TYP  DC  Amazon Technologies Inc.
+               ├GEO Boardman, Oregon (US)
+               └REP ✓ NONE
+
+
+╭─────────────────────────────────╮
+│ Detailed trace to 34.210.149.93 │
+╰─────────────────────────────────╯
+(B
+[?12l[?25h[?25l[?12l[?25h╔═[  1. _gateway (172.19.13.1) ]═════════════════════════════════════════════════════════════════════╗
+        ├RTT 0.3 ms
+        ├LOS 0% packet loss
+        └TYP  BOGON  rfc1918 (Private Space)
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h╔═[  2. 172.18.10.1 ]════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT 0.3 ms
+        ├LOS 0% packet loss
+        └TYP  BOGON  rfc1918 (Private Space)
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[  3. 125.23.100.177 ]═════════════════════════════════════════════════════════════════════════════╗
+        ├RTT 1.3 ms
+        ├LOS 20% packet loss
+        ├ASN [AS9498] BBIL-AP BHARTI Airtel Ltd., IN
+[?12l[?25h[?25l[?12l[?25h        ├RNK #22  TOP 35 AS 
+        ├ORG BHARTI INFOTEL LTD. (Bharti Airtel Limited)
+        ├NET BHARTI-IN
+        ├ROA ✓ VALID (2 ROAs found)
+        ├TYP  Isp 
+        ├GEO Hazāribāgh, Jharkhand (IN)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h╔═[  4. 116.119.164.178 ]════════════════════════════════════════════════════════════════════════════╗
+        ├RTT 179.3 ms
+        ├LOS 0% packet loss
+        ├ASN (BHARTITELESONIC / BHARTI TELESONIC INFRASTRUCTURE)
+[?12l[?25h[?25l[?12l[?25h        ├RNK #22  TOP 35 AS 
+        ├ORG N/A
+        ├NET BHARTITELESONIC (BHARTI TELESONIC INFRASTRUCTURE / 234 Okhla Industrial Area,)
+        ├ROA N/A (hop address not announced)
+        ├TYP  Isp 
+        ├GEO Chennai, Tamil Nadu (IN)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h╔═[  5. ??? ]════════════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT * (No reply)
+        └LOS 100% packet loss
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[  6. prs-bb1-link.ip.twelve99.net (62.115.124.54) ]═══════════════════════════════════════════════╗
+        ├RTT 190.2 ms
+        ├LOS 60% packet loss
+        ├ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+[?12l[?25h[?25l[?12l[?25h        ├RNK #2  TOP 10 AS 
+        ├ORG Arelion Sweden AB
+        ├NET EU-ARELION-20140617
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  Isp 
+        ├GEO Paris, Île-de-France (FR)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[  7. rest-bb1-link.ip.twelve99.net (62.115.140.105) ]═════════════════════════════════════════════╗
+        ├RTT 273.1 ms
+        ├LOS 80% packet loss
+        ├ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+[?12l[?25h[?25l[?12l[?25h        ├RNK #2  TOP 10 AS 
+        ├ORG Arelion Sweden AB
+        ├NET EU-ARELION-20130924
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  Isp 
+        ├GEO Ashburn, Virginia (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[  8. lax-b22-link.ip.twelve99.net (62.115.139.195) ]══════════════════════════════════════════════╗
+        ├RTT 274.9 ms
+        ├LOS 0% packet loss
+        ├ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+[?12l[?25h[?25l[?12l[?25h        ├RNK #2  TOP 10 AS 
+        ├ORG Arelion Sweden AB
+        ├NET EU-ARELION-20130924
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  Isp 
+        ├GEO Los Angeles, California (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[  9. lax-bb1-link.ip.twelve99.net (62.115.140.226) ]══════════════════════════════════════════════╗
+        ├RTT 272.9 ms
+        ├LOS 60% packet loss
+        ├ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+[?12l[?25h[?25l[?12l[?25h        ├RNK #2  TOP 10 AS 
+        ├ORG Arelion Sweden AB
+        ├NET EU-ARELION-20130924
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  Isp 
+        ├GEO Los Angeles, California (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[ 10. lax-b5-link.ip.twelve99.net (62.115.142.179) ]═══════════════════════════════════════════════╗
+        ├RTT 277.2 ms
+        ├LOS 0% packet loss
+        ├ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+[?12l[?25h[?25l[?12l[?25h        ├RNK #2  TOP 10 AS 
+        ├ORG Arelion Sweden AB
+        ├NET EU-ARELION-20130924
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  Isp 
+        ├GEO Los Angeles, California (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h╔═[ 11. ??? ]════════════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT * (No reply)
+        └LOS 100% packet loss
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[ 12. 108.166.232.42 ]═════════════════════════════════════════════════════════════════════════════╗
+        ├RTT 290.2 ms
+        ├LOS 0% packet loss
+        ├ASN [AS16509] AMAZON-02 - Amazon.com, US
+[?12l[?25h[?25l[?12l[?25h        ├RNK #564  TOP 1000 AS 
+        ├ORG Amazon.com, Inc.
+        ├NET AMAZO-4
+        ├ROA ✓ VALID (1 ROA found)
+        ├TYP  DC  Amazon AWS (us-west-2)
+        ├GEO Boardman, Oregon (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h╔═[ 13. ??? ]════════════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT * (No reply)
+        └LOS 100% packet loss
+
+[?12l[?25h[?25l[?12l[?25h╔═[ 14. ??? ]════════════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT * (No reply)
+        └LOS 100% packet loss
+
+[?12l[?25h[?25l[?12l[?25h╔═[ 15. ??? ]════════════════════════════════════════════════════════════════════════════════════════╗
+        ├RTT * (No reply)
+        └LOS 100% packet loss
+
+[?12l[?25h[?25l[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h[?25l[?12l[?25h[?12l[?25h╔═[ 16. ec2-34-210-149-93.us-west-2.compute.amazonaws.com (34.210.149.93) ]══════════════════════════╗
+        ├RTT 299.4 ms
+        ├LOS 0% packet loss
+        ├ASN [AS16509] AMAZON-02 - Amazon.com, US
+[?12l[?25h[?25l[?12l[?25h        ├RNK #564  TOP 1000 AS 
+        ├ORG Amazon Technologies Inc.
+        ├NET AT-88-Z
+        ├ROA ✓ VALID (2 ROAs found)
+        ├TYP  DC  Amazon Technologies Inc.
+        ├GEO Boardman, Oregon (US)
+        └REP ✓ NONE
+[?12l[?25h[?25l[?12l[?25h
+
+[?12l[?25h[?25l[?12l[?25h
+Trace completed in 79 seconds on 2026-01-30 15:02:15 IST
+
+
+╭──────────────────────────╮
+│ AS path to 34.210.149.93 │
+╰──────────────────────────╯
+(B
+  9498   BBIL-AP BHARTI Airtel Ltd. •  TOP 35 AS   Local AS 
+ ╭╯
+ ╰1299   TWELVE99 - Arelion Sweden AB •  TOP 10 AS 
+ ╭╯
+ ╰16509  AMAZON-02 - Amazon.com •  TOP 1000 AS 
+
+(B
+
+======================================================================

@@ -1,0 +1,67 @@
+ISP NETWORK EVIDENCE: DETAILED PATH & OWNER REPORT
+REPORT TIME : Jan 30, 2026 - 05:22 PM IST
+===============================================================================================
+
+TARGET IP: 54.212.210.230
+Hop | IP Address      | RTT      | ASN & Company                  | Location                 
+-----------------------------------------------------------------------------------------------
+1   | 172.19.13.1     | 0.5ms    | N/A                            | Unknown
+2   | 172.18.10.1     | 0.3ms    | N/A                            | Unknown
+3   | 125.23.100.177  | 1.3ms    | [AS9498] BBIL-AP BHARTI Airtel | Hazāribāgh, Jharkhand (IN
+4   | 116.119.112.98  | 214.7ms  | [AS9498] BBIL-AP BHARTI Airtel | Mumbai, Maharashtra (IN)
+5   | ???             | *        | N/A                            | Unknown
+6   | 108.166.232.40  | 236.7ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+7   | ???             | *        | N/A                            | Unknown
+8   | 108.166.240.37  | 239.7ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+9   | ???             | *        | N/A                            | Unknown
+10  | 54.212.210.230  | 239.4ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+===============================================================================================
+
+TARGET IP: 34.210.149.93
+Hop | IP Address      | RTT      | ASN & Company                  | Location                 
+-----------------------------------------------------------------------------------------------
+1   | 172.19.13.1     | 0.3ms    | N/A                            | Unknown
+2   | 172.18.10.1     | 0.3ms    | N/A                            | Unknown
+3   | 125.23.100.177  | 2.1ms    | [AS9498] BBIL-AP BHARTI Airtel | Hazāribāgh, Jharkhand (IN
+4   | 116.119.164.178 | 179.3ms  | HARTITELESONIC / BHARTI TELESO | Chennai, Tamil Nadu (IN)
+5   | 62.115.42.118   | 182.4ms  | [AS1299] TWELVE99 - Arelion Sw | Marseille, Provence-Alpes
+6   | 62.115.124.54   | 190.3ms  | [AS1299] TWELVE99 - Arelion Sw | Paris, Île-de-France (FR)
+7   | 62.115.140.105  | 273.2ms  | [AS1299] TWELVE99 - Arelion Sw | Ashburn, Virginia (US)
+8   | 62.115.139.195  | 274.9ms  | [AS1299] TWELVE99 - Arelion Sw | Los Angeles, California (
+9   | 62.115.140.226  | 272.9ms  | [AS1299] TWELVE99 - Arelion Sw | Los Angeles, California (
+10  | 62.115.142.179  | 277.4ms  | [AS1299] TWELVE99 - Arelion Sw | Los Angeles, California (
+11  | ???             | *        | N/A                            | Unknown
+12  | 108.166.232.42  | 290.2ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+13  | ???             | *        | N/A                            | Unknown
+14  | ???             | *        | N/A                            | Unknown
+15  | ???             | *        | N/A                            | Unknown
+16  | 34.210.149.93   | 297.4ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+===============================================================================================
+
+TARGET IP: 52.39.60.6
+Hop | IP Address      | RTT      | ASN & Company                  | Location                 
+-----------------------------------------------------------------------------------------------
+1   | 172.19.13.1     | 0.3ms    | N/A                            | Unknown
+2   | 172.18.10.1     | 0.3ms    | N/A                            | Unknown
+3   | ???             | *        | N/A                            | Unknown
+4   | 116.119.44.136  | 225.0ms  | [AS9498] BBIL-AP BHARTI Airtel | Mumbai, Maharashtra (IN)
+5   | ???             | *        | N/A                            | Unknown
+6   | 108.166.232.40  | 244.3ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+7   | ???             | *        | N/A                            | Unknown
+8   | ???             | *        | N/A                            | Unknown
+9   | ???             | *        | N/A                            | Unknown
+10  | 52.39.60.6      | 246.8ms  | [AS16509] AMAZON-02 - Amazon.c | Boardman, Oregon (US)
+===============================================================================================
+
+TARGET IP: 158.120.16.58
+Hop | IP Address      | RTT      | ASN & Company                  | Location                 
+-----------------------------------------------------------------------------------------------
+1   | 172.19.13.1     | 0.4ms    | N/A                            | Unknown
+2   | 172.18.10.1     | 0.3ms    | N/A                            | Unknown
+3   | 125.23.100.177  | 1.3ms    | [AS9498] BBIL-AP BHARTI Airtel | Hazāribāgh, Jharkhand (IN
+4   | 116.119.164.164 | 191.0ms  | HARTITELESONIC / BHARTI TELESO | Chennai, Tamil Nadu (IN)
+5   | 185.1.226.160   | 202.7ms  | N/A                            | null, null (null)
+6   | 62.69.146.81    | 228.8ms  | N/A                            | Brisbane, QLD (AU)
+7   | 140.91.198.140  | 220.7ms  | [AS31898] ORACLE-BMC-31898 - O | Frankfurt am Main, Hesse 
+8   | 158.120.16.58   | 220.8ms  | [AS31898] ORACLE-BMC-31898 - O | Frankfurt am Main, Hesse 
+===============================================================================================

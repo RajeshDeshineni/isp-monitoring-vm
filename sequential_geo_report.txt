@@ -1,0 +1,67 @@
+ISP CONSOLIDATED GEOGRAPHICAL PATH REPORT
+REPORT TIME : Jan 30, 2026 - 05:08 PM IST
+===========================================================================
+
+TARGET IP: 54.212.210.230
+Hop  | RTT        | ASN        | Location (City, Country)           
+---------------------------------------------------------------------------
+1    | 0.4ms      | N/A        | Unknown Location
+2    | 0.3ms      | N/A        | Unknown Location
+3    | 1.2ms      | AS9498     | Hazāribāgh, Jharkhand (IN)
+4    | 214.7ms    | AS9498     | Mumbai, Maharashtra (IN)
+5    | *          | N/A        | Unknown Location
+6    | 240.1ms    | AS16509    | Boardman, Oregon (US)
+7    | *          | N/A        | Unknown Location
+8    | *          | N/A        | Unknown Location
+9    | *          | N/A        | Unknown Location
+10   | 237.4ms    | AS16509    | Boardman, Oregon (US)
+===========================================================================
+
+TARGET IP: 34.210.149.93
+Hop  | RTT        | ASN        | Location (City, Country)           
+---------------------------------------------------------------------------
+1    | 0.3ms      | N/A        | Unknown Location
+2    | 0.2ms      | N/A        | Unknown Location
+3    | 1.4ms      | AS9498     | Hazāribāgh, Jharkhand (IN)
+4    | 179.2ms    | N/A        | Chennai, Tamil Nadu (IN)
+5    | 184.4ms    | AS1299     | Marseille, Provence-Alpes-Côte d'Az
+6    | 190.3ms    | AS1299     | Paris, Île-de-France (FR)
+7    | 273.1ms    | AS1299     | Ashburn, Virginia (US)
+8    | 275.1ms    | AS1299     | Los Angeles, California (US)
+9    | 272.9ms    | AS1299     | Los Angeles, California (US)
+10   | 277.4ms    | AS1299     | Los Angeles, California (US)
+11   | *          | N/A        | Unknown Location
+12   | 296.9ms    | AS16509    | Boardman, Oregon (US)
+13   | *          | N/A        | Unknown Location
+14   | *          | N/A        | Unknown Location
+15   | *          | N/A        | Unknown Location
+16   | 297.4ms    | AS16509    | Boardman, Oregon (US)
+===========================================================================
+
+TARGET IP: 52.39.60.6
+Hop  | RTT        | ASN        | Location (City, Country)           
+---------------------------------------------------------------------------
+1    | 0.3ms      | N/A        | Unknown Location
+2    | 0.2ms      | N/A        | Unknown Location
+3    | 1.3ms      | AS9498     | Hazāribāgh, Jharkhand (IN)
+4    | 223.2ms    | AS9498     | Mumbai, Maharashtra (IN)
+5    | *          | N/A        | Unknown Location
+6    | 237.9ms    | AS16509    | Boardman, Oregon (US)
+7    | *          | N/A        | Unknown Location
+8    | *          | N/A        | Unknown Location
+9    | *          | N/A        | Unknown Location
+10   | 248.9ms    | AS16509    | Boardman, Oregon (US)
+===========================================================================
+
+TARGET IP: 158.120.16.58
+Hop  | RTT        | ASN        | Location (City, Country)           
+---------------------------------------------------------------------------
+1    | 0.3ms      | N/A        | Unknown Location
+2    | 0.2ms      | N/A        | Unknown Location
+3    | 1.6ms      | AS9498     | Hazāribāgh, Jharkhand (IN)
+4    | 191.1ms    | N/A        | Chennai, Tamil Nadu (IN)
+5    | 202.7ms    | N/A        | null, null (null)
+6    | 221.5ms    | N/A        | Brisbane, QLD (AU)
+7    | 220.6ms    | AS31898    | Frankfurt am Main, Hesse (DE)
+8    | 220.8ms    | AS31898    | Frankfurt am Main, Hesse (DE)
+===========================================================================

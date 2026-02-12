@@ -1,0 +1,115 @@
+NETWORK INCIDENT EVIDENCE REPORT
+======================================================================
+REPORT TIME : Jan 30, 2026 - 03:44 PM IST
+DESTINATION : 34.210.149.93
+SITE/ZONE   : HYDW / ZONE-1
+======================================================================
+
+DETAILED PATH ANALYSIS:
+----------------------------------------------------------------------
+╭──────────────────────────────╮
+│ ASN lookup for 34.210.149.93 │
+╰──────────────────────────────╯
+
+ 34.210.149.93   |PTR ec2-34-210-149-93.us-west-2.compute.amazonaws.com
+                 |ASN 16509 (AMAZON-02 - Amazon.com, US)
+                 |TYP  DC  Amazon Technologies Inc.
+                 |GEO Boardman, Oregon (US)
+╭─────────────────────────────────╮
+│ Detailed trace to 34.210.149.93 │
+╰─────────────────────────────────╯
+
+HOP:  1. _gateway (172.19.13.1)  
+          |RTT 0.4 ms
+          |LOS 0% packet loss
+          |TYP  BOGON  rfc1918 (Private Space)
+HOP:  2. 172.18.10.1  
+          |RTT 0.3 ms
+          |LOS 0% packet loss
+          |TYP  BOGON  rfc1918 (Private Space)
+HOP:  3. 125.23.100.177  
+          |RTT 1.2 ms
+          |LOS 0% packet loss
+          |ASN [AS9498] BBIL-AP BHARTI Airtel Ltd., IN
+          |TYP  Isp 
+          |GEO Hazāribāgh, Jharkhand (IN)
+HOP:  4. 116.119.164.178  
+          |RTT 187.1 ms
+          |LOS 0% packet loss
+          |ASN HARTITELESONIC / BHARTI TELESONIC INFRASTRUCTURE)
+          |TYP  Isp 
+          |GEO Chennai, Tamil Nadu (IN)
+HOP:  5. mei-b5-link.ip.twelve99.net (62.115.42.118)  
+          |RTT 182.6 ms
+          |LOS 0% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Marseille, Provence-Alpes-Côte d'Azur (FR)
+HOP:  6. prs-bb1-link.ip.twelve99.net (62.115.124.54)  
+          |RTT 190.2 ms
+          |LOS 0% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Paris, Île-de-France (FR)
+HOP:  7. rest-bb1-link.ip.twelve99.net (62.115.140.105)  
+          |RTT 273.2 ms
+          |LOS 0% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Ashburn, Virginia (US)
+HOP:  8. lax-b22-link.ip.twelve99.net (62.115.139.195)  
+          |RTT 274.9 ms
+          |LOS 0% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Los Angeles, California (US)
+HOP:  9. lax-bb1-link.ip.twelve99.net (62.115.140.226)  
+          |RTT 272.8 ms
+          |LOS 60% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Los Angeles, California (US)
+HOP: 10. lax-b5-link.ip.twelve99.net (62.115.142.179)  
+          |RTT 277.2 ms
+          |LOS 0% packet loss
+          |ASN [AS1299] TWELVE99 - Arelion Sweden AB, SE
+          |TYP  Isp 
+          |GEO Los Angeles, California (US)
+HOP: 11.   
+          |RTT * (No reply)
+          |LOS 100% packet loss
+HOP: 12. 108.166.232.42  
+          |RTT 290.2 ms
+          |LOS 0% packet loss
+          |ASN [AS16509] AMAZON-02 - Amazon.com, US
+          |TYP  DC  Amazon AWS (us-west-2)
+          |GEO Boardman, Oregon (US)
+HOP: 13.   
+          |RTT * (No reply)
+          |LOS 100% packet loss
+HOP: 14.   
+          |RTT * (No reply)
+          |LOS 100% packet loss
+HOP: 15.   
+          |RTT * (No reply)
+          |LOS 100% packet loss
+HOP: 16. ec2-34-210-149-93.us-west-2.compute.amazonaws.com (34.210.149.93)  
+          |RTT 299.4 ms
+          |LOS 0% packet loss
+          |ASN [AS16509] AMAZON-02 - Amazon.com, 
+          |TYP  DC  Amazon Technologies Inc.
+          |GEO Boardman, Oregon (US)
+Trace completed in 96 seconds on 2026-01-30 15:45:56 IST
+╭──────────────────────────╮
+│ AS path to 34.210.149.93 │
+╰──────────────────────────╯
+
+  9498   BBIL-AP BHARTI Airtel Ltd. •  TOP 35 AS   Local AS 
+ ╭╯
+ ╰1299   TWELVE99 - Arelion Sweden AB •  TOP 10 AS 
+ ╭╯
+ ╰16509  AMAZON-02 - Amazon.com •  TOP 1000 AS 
+
+
+======================================================================
+END OF REPORT
